@@ -4,6 +4,7 @@ import net.fabricmc.api.ModInitializer;
 
 import net.minecraft.resources.Identifier;
 
+import net.oba.lastchance.Items.ModItems;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
@@ -17,7 +18,7 @@ public class LastChance implements ModInitializer {
 
 	@Override
 	public void onInitialize() {
-
+		ModItems.initModItems();
 	}
 
 	public static Identifier id(String path) {
