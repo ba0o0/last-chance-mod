@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "# #",
+    "ToT",
+    "# #"
+  ],
+  "key": {
+    "#": "minecraft:wind_charge",
+    "T": "minecraft:totem_of_undying",
+    "o": "minecraft:dragon_egg"
+  },
+  "result": {
+    "id": "last-chance:guardian_wings",
+    "count": 1
+  }
+}
